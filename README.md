@@ -1,8 +1,8 @@
-# 🏪 ComércioIA
+# ComércioIA
 
-Assistente inteligente para pequenos comércios. Gerencie vendas, clientes, estoque e descubra insights automáticos com IA.
+Protótipo de uma aplicação para pequenos comércios, com cadastro de clientes, controle de estoque e registro de vendas. Este repositório fica fora da seleção de [projetos de análise de dados](https://github.com/Mateuszsr).
 
-## 🚀 Como rodar
+## Como rodar
 
 ### 1. Instalar dependências
 ```bash
@@ -42,7 +42,7 @@ Acesse: http://localhost:3000
 
 ---
 
-## 📦 Stack
+## Stack
 
 - **Next.js 14** (App Router)
 - **Prisma + SQLite** (banco simples, zero configuração)
@@ -51,14 +51,14 @@ Acesse: http://localhost:3000
 - **Anthropic SDK** (IA via Claude)
 - **Tailwind CSS**
 
-## 🌐 Deploy (Vercel)
+## Deploy (Vercel)
 
 1. Crie um projeto na [Vercel](https://vercel.com)
 2. Adicione as variáveis de ambiente
 3. Para produção, troque SQLite por PostgreSQL (Vercel Postgres ou Neon)
 4. `git push` — deploy automático
 
-## 📁 Estrutura
+## Estrutura
 
 ```
 comercioia/
@@ -88,7 +88,7 @@ comercioia/
     └── seed.ts        # Dados demo
 ```
 
-## 🔮 Próximos passos
+## Próximos passos
 
 - [ ] Migrar SQLite → PostgreSQL para produção
 - [ ] Relatórios em PDF exportável
